@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيدلية دكتور اسامة - خدمة 24 ساعة</title>
+    <meta name="description" content="صيدلية دكتور اسامة - خدمة صيدلانية مميزة 24 ساعة مع توصيل للمنزل">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: #f5f7fa;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1D9E75 0%, #185FA5 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+        
+        .services-section {
+            padding: 60px 20px;
+            background: white;
+            margin: 30px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid #e8eef5;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: #1D9E75;
+            box-shadow: 0 8px 16px rgba(29, 158, 117, 0.15);
+        }
+        
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .service-card:nth-child(1) .service-icon {
+            color: #185FA5;
+        }
+        
+        .service-card:nth-child(2) .service-icon {
+            color: #1D9E75;
+        }
+        
+        .service-card:nth-child(3) .service-icon {
+            color: #D85A30;
+        }
+        
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .service-card p {
+            font-size: 1rem;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .contact-section {
+            background: white;
+            padding: 60px 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin: 30px 0;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .contact-item .icon {
+            font-size: 2.2rem;
+            color: #1D9E75;
+            flex-shrink: 0;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e8f5f0;
+            border-radius: 12px;
+        }
+        
+        .contact-item .details h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .contact-item .details p {
+            font-size: 1.05rem;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .contact-item .details a {
+            color: #1D9E75;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-item .details a:hover {
+            text-decoration: underline;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .btn {
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+            background: #1D9E75;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #0F6E56;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(29, 158, 117, 0.3);
+        }
+        
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+        
+        .btn-whatsapp:hover {
+            background: #1eaa53;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            font-size: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            header p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>💊 صيدلية دكتور اسامة</h1>
+            <p>صيدليتك الموثوقة للخدمات الصيدلانية المميزة</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <div class="container">
+        <div class="services-section">
+            <h2 class="section-title">خدماتنا المميزة</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>تشغيل 24 ساعة</h3>
+                    <p>متاحة طول اليوم والليل لخدمتك بدون انقطاع، نحن هنا لك في أي وقت تحتاجنا</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>توصيل للمنزل</h3>
+                    <p>نوصل أدويتك والمنتجات الصحية مباشرة لباب بيتك بسرعة وأمان</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>خدمة احترافية</h3>
+                    <p>فريق صيدلاني مؤهل ومتخصص يقدم لك أفضل استشارات صيدلانية</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container">
+        <div class="contact-section">
+            <h2 class="section-title">📍 تواصل معنا</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="details">
+                        <h3>الهاتف</h3>
+                        <p><a href="tel:01221962846">01221962846</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="details">
+                        <h3>العنوان</h3>
+                        <p>شارع ابو زيد متفرع من شارع كنيسة مارجرجس - الخصوص</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fas fa-hourglass-end"></i>
+                    </div>
+                    <div class="details">
+                        <h3>أوقات العمل</h3>
+                        <p>مفتوحة 24 ساعة يومياً ✓</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="tel:01221962846" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> اتصل الآن
+                </a>
+                <a href="https://wa.me/201221962846?text=السلام عليكم، أنا بحتاج استشارة صيدلانية" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> واتس آب
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2024 صيدلية دكتور اسامة | جودة وأمان في كل صفقة ✓</p>
+        </div>
+    </footer>
+</body>
+</html>
